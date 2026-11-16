@@ -4,14 +4,14 @@
   "window_days": 400,
   "tables": {
     "dim_ba": 12,
-    "dim_date": 2892,
+    "dim_date": 2899,
     "fact_demand_hourly": 115186,
-    "fact_forecast_accuracy": 113766,
-    "model_predictions": 25841,
+    "fact_forecast_accuracy": 113741,
+    "model_predictions": 25827,
     "anomaly_scores": 115203,
     "model_scores": 11,
     "dq_results": 16,
     "dq_scorecard": 6
   },
-  "exported_at_utc": "2026-11-09T17:15:40.387650+00:00"
+  "exported_at_utc": "2026-11-16T16:53:29.277664+00:00"
 }
