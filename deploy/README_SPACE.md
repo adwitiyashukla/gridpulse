@@ -16,18 +16,18 @@ Day-ahead electricity demand forecasting for US balancing authorities,
 benchmarked against the EIA's own published day-ahead forecast.
 
 <!-- RESULTS:START -->
-LightGBM hybrid (+ EIA forecast as input) gets 2.591% MAPE where the EIA's own published forecast gets 3.541%, which is 26.8% better, measured on 25,823 test hours from 2026-08-25 onwards across 12 balancing authorities.
+LightGBM hybrid (+ EIA forecast as input) gets 2.567% MAPE where the EIA's own published forecast gets 3.592%, which is 28.6% better, measured on 25,816 test hours from 2026-09-01 onwards across 12 balancing authorities.
 
 | Model | MAPE % | MAE (MW) | RMSE (MW) | R2 | Peak-hour MAPE % | Hours scored | Skill vs EIA |
 |---|---|---|---|---|---|---|---|
-| **LightGBM hybrid** (+ EIA forecast as input) | 2.591 | 966 | 1,755 | 0.9960 | 2.461 | 25,823 | **+26.8%** |
-| **LightGBM** (global, quantile) | 3.239 | 1,245 | 2,208 | 0.9937 | 4.189 | 25,823 | **+8.5%** |
-| _EIA official forecast_ | 3.541 | 1,143 | 2,078 | 0.9944 | 2.156 | 25,511 | - (benchmark) |
-| **Ensemble** (GBM + LSTM) | 4.209 | 1,340 | 2,055 | 0.9945 | 4.066 | 25,823 | -18.9% |
-| Seasonal naive (24h) | 4.913 | 1,504 | 2,559 | 0.9915 | 4.378 | 25,823 | -38.8% |
-| **LSTM** encoder | 5.715 | 1,560 | 2,179 | 0.9938 | 4.009 | 25,794 | -61.4% |
-| **Transformer** encoder | 6.713 | 2,382 | 3,661 | 0.9826 | 6.458 | 25,794 | -89.6% |
-| Weekly naive (168h) | 9.197 | 2,805 | 4,597 | 0.9726 | 8.595 | 25,823 | -159.8% |
+| **LightGBM hybrid** (+ EIA forecast as input) | 2.567 | 941 | 1,712 | 0.9960 | 2.477 | 25,816 | **+28.6%** |
+| **LightGBM** (global, quantile) | 3.240 | 1,212 | 2,123 | 0.9939 | 4.293 | 25,816 | **+9.8%** |
+| _EIA official forecast_ | 3.592 | 1,131 | 2,059 | 0.9943 | 1.992 | 25,504 | - (benchmark) |
+| **Ensemble** (GBM + LSTM) | 4.368 | 1,422 | 2,174 | 0.9936 | 4.530 | 25,816 | -21.6% |
+| Seasonal naive (24h) | 4.971 | 1,496 | 2,525 | 0.9914 | 4.512 | 25,816 | -38.4% |
+| **Transformer** encoder | 6.037 | 2,064 | 3,166 | 0.9865 | 4.648 | 25,788 | -68.1% |
+| **LSTM** encoder | 6.053 | 1,761 | 2,554 | 0.9912 | 4.788 | 25,788 | -68.5% |
+| Weekly naive (168h) | 9.255 | 2,761 | 4,512 | 0.9725 | 8.416 | 25,816 | -157.6% |
 
 The P10, P50 and P90 rows are left out of this table. They draw the prediction interval rather than competing as point forecasts.
 <!-- RESULTS:END -->
