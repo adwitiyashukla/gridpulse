@@ -1,19 +1,19 @@
 {
-  "hours_scored": 831338,
-  "anomalies_found": 22078,
-  "anomaly_rate_pct": 2.656,
+  "hours_scored": 833354,
+  "anomalies_found": 22083,
+  "anomaly_rate_pct": 2.65,
   "by_type": {
-    "multivariate_outlier": 8245,
-    "unusual_daily_shape": 8023,
-    "demand_spike": 2921,
+    "multivariate_outlier": 8260,
+    "unusual_daily_shape": 8016,
+    "demand_spike": 2918,
     "frozen_telemetry": 2722,
     "extreme_ramp": 143,
     "demand_drop": 24
   },
   "by_severity": {
-    "none": 809260,
-    "low": 21732,
-    "medium": 292,
-    "high": 54
+    "none": 811271,
+    "low": 21707,
+    "medium": 319,
+    "high": 57
   }
 }
