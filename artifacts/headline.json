@@ -1,9 +1,9 @@
 {
   "best_model": "gbm_hybrid",
-  "best_mape_pct": 2.4718,
-  "eia_benchmark_mape_pct": 3.5906,
-  "skill_vs_eia_pct": 31.16,
-  "test_window_start": "2026-09-08",
-  "test_observations": 25815,
-  "generated_at_utc": "2026-12-07T20:35:16.047833+00:00"
+  "best_mape_pct": 2.3577,
+  "eia_benchmark_mape_pct": 3.6096,
+  "skill_vs_eia_pct": 34.68,
+  "test_window_start": "2026-09-16",
+  "test_observations": 25827,
+  "generated_at_utc": "2026-12-15T03:16:49.220351+00:00"
 }

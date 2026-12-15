@@ -1,17 +1,17 @@
 {
   "database": "gridpulse_app.duckdb",
-  "size_mb": 13.38,
+  "size_mb": 13.64,
   "window_days": 400,
   "tables": {
     "dim_ba": 12,
-    "dim_date": 2920,
+    "dim_date": 2927,
     "fact_demand_hourly": 115186,
-    "fact_forecast_accuracy": 113792,
-    "model_predictions": 25815,
-    "anomaly_scores": 115203,
+    "fact_forecast_accuracy": 113840,
+    "model_predictions": 25827,
+    "anomaly_scores": 115204,
     "model_scores": 11,
     "dq_results": 16,
     "dq_scorecard": 6
   },
-  "exported_at_utc": "2026-12-07T20:35:54.309097+00:00"
+  "exported_at_utc": "2026-12-15T03:17:55.435579+00:00"
 }
