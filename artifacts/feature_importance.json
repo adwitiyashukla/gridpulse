@@ -1,122 +1,122 @@
 [
   {
     "feature":"cooling_x_hour",
-    "gain":3164456.7259492055
+    "gain":3201543.2390863672
   },
   {
     "feature":"temp_roll_mean_24h",
-    "gain":1547840.0305755734
+    "gain":1530312.9707362056
   },
   {
     "feature":"ba_code",
-    "gain":1312536.2555034086
+    "gain":1327132.4140159637
   },
   {
     "feature":"temp_squared",
-    "gain":887624.0863385871
+    "gain":896927.943169497
   },
   {
     "feature":"demand_lag_24h",
-    "gain":772697.8660074174
+    "gain":736508.4996766523
   },
   {
     "feature":"hour_sin",
-    "gain":688856.5778663009
+    "gain":696954.1308196709
   },
   {
     "feature":"temperature_2m",
-    "gain":523173.3328098431
+    "gain":535086.0075231791
   },
   {
     "feature":"doy_cos",
-    "gain":410165.2791207284
-  },
-  {
-    "feature":"hour_cos",
-    "gain":384838.9574348852
+    "gain":419076.6919139773
   },
   {
     "feature":"apparent_temperature",
-    "gain":381675.4285994545
+    "gain":392427.5250955448
+  },
+  {
+    "feature":"hour_cos",
+    "gain":391123.4068763256
   },
   {
     "feature":"doy_sin",
-    "gain":262217.9379201606
+    "gain":273706.3786856532
   },
   {
     "feature":"demand_lag_25h",
-    "gain":251667.6589819863
+    "gain":247799.7383994013
   },
   {
     "feature":"cooling_x_business",
-    "gain":210652.7529665828
+    "gain":199798.0982484818
   },
   {
     "feature":"demand_roll_mean_168h",
-    "gain":133101.9941972718
+    "gain":139908.6504611224
   },
   {
     "feature":"heating_x_business",
-    "gain":128311.7112710699
-  },
-  {
-    "feature":"heating_degrees",
-    "gain":128294.5513456538
+    "gain":129387.3922873214
   },
   {
     "feature":"shortwave_radiation",
-    "gain":117045.6787959039
+    "gain":120139.8683452383
+  },
+  {
+    "feature":"heating_degrees",
+    "gain":117337.1427966505
   },
   {
     "feature":"dow_sin",
-    "gain":110420.5835573003
+    "gain":111947.9446326047
   },
   {
     "feature":"dew_point_2m",
-    "gain":103352.9629293159
+    "gain":105593.2753103971
   },
   {
     "feature":"is_business_day",
-    "gain":83212.352583833
+    "gain":89046.8659930676
   },
   {
     "feature":"temp_lag_24h",
-    "gain":79689.3210110962
+    "gain":78422.8429306895
   },
   {
     "feature":"demand_roll_mean_24h",
-    "gain":59161.2829430625
-  },
-  {
-    "feature":"demand_lag_168h",
-    "gain":56508.1167126894
-  },
-  {
-    "feature":"demand_roll_std_168h",
-    "gain":54234.036380738
+    "gain":62730.5038811713
   },
   {
     "feature":"relative_humidity_2m",
-    "gain":54027.1813051626
+    "gain":55529.9014376998
+  },
+  {
+    "feature":"demand_roll_std_168h",
+    "gain":54193.8017871603
+  },
+  {
+    "feature":"demand_lag_168h",
+    "gain":51005.8980109319
   },
   {
     "feature":"demand_roll_std_24h",
-    "gain":39303.6485182568
+    "gain":38859.93525327
   },
   {
     "feature":"demand_lag_26h",
-    "gain":32585.1895556897
-  },
-  {
-    "feature":"demand_lag_48h",
-    "gain":31976.9752428532
+    "gain":33669.6125899926
   },
   {
     "feature":"demand_lag_336h",
-    "gain":28178.1462312564
+    "gain":28166.9236020744
   },
   {
-    "feature":"is_weekend",
-    "gain":25140.1929845363
+    "feature":"demand_lag_48h",
+    "gain":28165.9705588073
+  },
+  {
+    "feature":"temp_change_24h",
+    "gain":24110.4119575471
   }
 ]

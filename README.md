@@ -146,18 +146,18 @@ both because showing only the better one would be misleading.
 ## What the numbers say
 
 <!-- RESULTS:START -->
-LightGBM hybrid (+ EIA forecast as input) gets 2.371% MAPE where the EIA's own published forecast gets 3.637%, which is 34.8% better, measured on 25,839 test hours from 2026-09-22 onwards across 12 balancing authorities.
+LightGBM hybrid (+ EIA forecast as input) gets 2.449% MAPE where the EIA's own published forecast gets 3.713%, which is 34.0% better, measured on 25,841 test hours from 2026-09-29 onwards across 12 balancing authorities.
 
 | Model | MAPE % | MAE (MW) | RMSE (MW) | R2 | Peak-hour MAPE % | Hours scored | Skill vs EIA |
 |---|---|---|---|---|---|---|---|
-| **LightGBM hybrid** (+ EIA forecast as input) | 2.371 | 761 | 1,206 | 0.9978 | 1.905 | 25,839 | **+34.8%** |
-| **LightGBM** (global, quantile) | 3.066 | 1,025 | 1,634 | 0.9960 | 3.673 | 25,839 | **+15.7%** |
-| _EIA official forecast_ | 3.637 | 1,098 | 1,983 | 0.9942 | 1.700 | 25,622 | - (benchmark) |
-| **Ensemble** (GBM + LSTM) | 3.992 | 1,196 | 1,793 | 0.9952 | 4.071 | 25,839 | -9.8% |
-| Seasonal naive (24h) | 4.790 | 1,393 | 2,324 | 0.9920 | 4.050 | 25,839 | -31.7% |
-| **LSTM** encoder | 5.435 | 1,500 | 2,245 | 0.9925 | 4.541 | 25,818 | -49.4% |
-| **Transformer** encoder | 6.034 | 1,830 | 2,722 | 0.9890 | 6.151 | 25,818 | -65.9% |
-| Weekly naive (168h) | 8.641 | 2,435 | 3,977 | 0.9765 | 7.355 | 25,839 | -137.6% |
+| **LightGBM hybrid** (+ EIA forecast as input) | 2.449 | 781 | 1,241 | 0.9977 | 1.931 | 25,841 | **+34.0%** |
+| **LightGBM** (global, quantile) | 3.159 | 1,054 | 1,689 | 0.9958 | 3.725 | 25,841 | **+14.9%** |
+| _EIA official forecast_ | 3.713 | 1,124 | 2,029 | 0.9939 | 1.743 | 25,648 | - (benchmark) |
+| **Ensemble** (GBM + LSTM) | 3.990 | 1,154 | 1,714 | 0.9956 | 3.825 | 25,841 | -7.5% |
+| Seasonal naive (24h) | 4.953 | 1,439 | 2,392 | 0.9915 | 4.038 | 25,841 | -33.4% |
+| **LSTM** encoder | 5.397 | 1,402 | 2,036 | 0.9939 | 3.985 | 25,818 | -45.4% |
+| **Transformer** encoder | 6.541 | 2,104 | 3,187 | 0.9849 | 6.424 | 25,818 | -76.2% |
+| Weekly naive (168h) | 8.143 | 2,293 | 3,644 | 0.9803 | 6.139 | 25,841 | -119.3% |
 
 The P10, P50 and P90 rows are left out of this table. They draw the prediction interval rather than competing as point forecasts.
 <!-- RESULTS:END -->
